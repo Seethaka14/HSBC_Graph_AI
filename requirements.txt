@@ -1,0 +1,9 @@
+torch
+torch_geometric
+scipy
+scikit-learn
+pandas
+gensim
+spacy
+neo4j
+python-dotenv

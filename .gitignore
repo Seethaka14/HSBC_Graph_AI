@@ -1,0 +1,5 @@
+﻿.env
+data/
+**/data/
+__pycache__/
+*.pt
